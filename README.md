@@ -1,75 +1,75 @@
-# Reachy 2 MuJoCo 房间声学模拟
+# Reachy 2 MuJoCo Room Acoustics Simulation
 
-在带家具的公寓客厅里，模拟 Reachy 2 头部的四个麦克风如何接收声音。可以看机器人转头、追踪一条声传播路径、监听各个麦克风，并对比空房间和有家具时的音频、房间脉冲响应和混响时间。
+This project simulates what the four microphones mounted on Reachy 2's head hear in a furnished apartment. You can watch the robot turn its head, trace sound paths, monitor each microphone, and compare recordings, room impulse responses, and reverberation times for the empty and furnished room.
 
-MuJoCo 负责机器人和房间的三维场景，以及转头时麦克风的空间位置。Pyroomacoustics 和项目中的声学模型根据这些位置计算四路信号。默认场景的室内尺寸为 **6 × 4 × 2.6 米**。
+MuJoCo renders the 3D scene and updates the microphone positions as the robot moves. Pyroomacoustics and the project's acoustic model use those positions to generate four microphone signals. The room interior measures **6 × 4 × 2.6 m**.
 
-![MuJoCo 中的公寓客厅和 Reachy 2](outputs/apartment_preview.png)
+![Apartment and Reachy 2 in MuJoCo](outputs/apartment_preview.png)
 
-## 启动
+## Getting started
 
-1. 在 **64 位 Windows** 上下载或复制整个 `Reachy2-MuJoCo` 文件夹。如果下载的是 ZIP，先解压。
-2. 双击 [`Open Reachy 2 MuJoCo.cmd`](Open%20Reachy%202%20MuJoCo.cmd)。项目自带 Python 和运行依赖，无需安装 Isaac Sim。
-3. 点击 MuJoCo 的三维视图，让窗口接收键盘输入。打开后会自动转头，声音默认关闭。
+1. On **64-bit Windows**, download or copy the entire `Reachy2-MuJoCo` folder. If you downloaded a ZIP, extract it first.
+2. Double-click [`Open Reachy 2 MuJoCo.cmd`](Open%20Reachy%202%20MuJoCo.cmd). The project bundles Python and its dependencies and runs independently of Isaac Sim.
+3. Click the MuJoCo viewport to give it keyboard focus. The robot starts turning its head automatically, with audio muted.
 
-## 演示空房和有家具的区别
+## Demo the empty and furnished room
 
-1. 按 **`5`** 进入混音页，四个声源从同一时间点同时播放。想单独听沙发后方的声源，按 **`3`**。
-2. 看界面上的 **`Furnished`** 或 **`Empty room`**。按 **`F`** 切换，确认当前房间模式。
-3. 按 **`L`** 播放当前页的录音。从头听完一版后，按 **`F` → `L`** 从头播放另一版。每对录音使用同一头部姿态、语音和播放增益。
-4. **`V`** 暂停并静音，再按一次从暂停处继续。**`K`** 停止录音和实时监听。默认立体声使用左、右麦克风，按 **`M`** 可逐路监听，按 **`S`** 返回立体声。
+1. Press **`5`** to select the mix page, where all four sources play simultaneously. For a clearer example of occlusion, press **`3`** to isolate the speaker behind the sofa.
+2. Check the **`Furnished`** or **`Empty room`** label in the viewer. Press **`F`** to switch room modes.
+3. Press **`L`** to play the recording for the current page and room mode. Then press **`F` → `L`** to hear the other version from the beginning. Each pair uses the same speech, head pose, and playback gain.
+4. Press **`V`** to pause and mute the recording, then press it again to resume. Press **`K`** to stop both recording playback and live monitoring. Stereo playback uses the left and right microphones. Press **`M`** to listen to one microphone at a time or **`S`** to restore stereo.
 
-不方便打开界面时，也可以直接播放 [25 秒立体声 A/B 对照](outputs/reachy2_leader_room_AB_stereo.wav)。**0:00** 开始是空房，**0:13** 开始是有家具。
+You can also play the [25-second stereo A/B demo](outputs/reachy2_leader_room_AB_stereo.wav) in an audio player. The empty room starts at **0:00**, and the furnished room starts at **0:13**.
 
-## 功能和快捷键
+## Controls
 
-| 按键 | 功能 |
+| Key | Action |
 | --- | --- |
-| `1`–`4` | 分别查看和监听 `Source1`–`Source4`。`1` 适合观察茶几和沙发的一次反射，`2` 对应窗前织物反射，`3` 对应沙发遮挡。 |
-| `5` | 进入四声源混音页。四个输入声源同时发声，仿真仍输出四路麦克风信号。 |
-| `F` | 切换有家具和空房间。实时监听会随之更新。回放录音时，按 `L` 播放切换后的版本。 |
-| `L` / `K` | 从头播放当前页、当前模式的录音 / 停止所有声音。 |
-| `V` | 回放时暂停或继续，未回放时开启或关闭实时监听。实时监听和四路波形会跟随头部运动。 |
-| `M` / `S` | 逐路监听麦克风 / 恢复左右麦立体声。`M` 同时选择 RIR 或衰减图所显示的麦克风。 |
-| `B` | 在实时头部姿态与固定声学参考姿态之间切换。适合排除转头影响来比较房间。 |
-| `Space` | 切换自动转头和手动模式。在手动模式下，按 `Shift` + `Tab` 打开右侧面板，在 **Control** 中调节 `drive_neck_yaw`、`drive_neck_pitch` 和 `drive_neck_roll`。 |
-| `R` / `H` | 返回房间总览 / 在头部特写和整机视图之间切换。拖动鼠标旋转视角，滚轮缩放。 |
-| `G` | 显示或隐藏房间边界与传播路径。青色表示直达路径，红色表示被家具遮挡的直达路径，黄色表示墙面等房间表面的一次反射，绿色表示家具表面的一次反射。 |
-| `D` | 查看有家具和空房间的后段衰减曲线与四路 RT60。当前页还没有快照时，自动生成一份对照。 |
-| `A` | 按当前声学姿态重新生成当前页的空房、有家具 WAV 和 RT60 CSV。之后该页按 `L` 会优先播放本次运行生成的录音。 |
-| `W` | 在实时波形和已捕捉的房间脉冲响应（RIR）之间切换。 |
+| `1`–`4` | Select an individual source, `Source1`–`Source4`. Use `1` to see first reflections from the coffee table and sofa, `2` for reflections from the window fabric, and `3` to hear the effect of the sofa blocking the direct path. |
+| `5` | Select the four-source mix. All four sources play simultaneously, and the simulator produces four microphone channels. |
+| `F` | Switch between the empty and furnished room. The live monitor updates as you switch. Press `L` to start the recording for the newly selected room mode. |
+| `L` / `K` | Play the current page and room recording from the beginning / stop all audio. |
+| `V` | Pause or resume a recording. Between recordings, toggle live monitoring. In live mode, the signal and waveforms follow the moving head. |
+| `M` / `S` | Cycle through individual microphones / return to left-right stereo. `M` also selects the microphone shown in the impulse response and decay plots. |
+| `B` | Switch between the moving head pose and a fixed acoustic reference pose for a controlled room comparison. |
+| `Space` | Switch between automatic head motion and manual control. In manual mode, press `Shift` + `Tab` to open the right panel and adjust `drive_neck_yaw`, `drive_neck_pitch`, and `drive_neck_roll` under **Control**. |
+| `R` / `H` | Return to the room overview / toggle between the head close-up and the full robot view. Drag to orbit the camera and scroll to zoom. |
+| `G` | Show or hide the room boundaries and sound paths. Cyan marks the direct path, red marks a direct path blocked by furniture, yellow marks first reflections from room surfaces, and green marks first reflections from furniture. |
+| `D` | Compare late decay curves and RT60 estimates for the four microphones. If the current page has no capture, the viewer creates one. |
+| `A` | Capture new empty-room and furnished-room WAV files and an RT60 CSV at the current acoustic pose. The resulting recordings take precedence when you press `L` on that page during the current session. |
+| `W` | Switch between live waveforms and the captured room impulse response (RIR). |
 
-## 查看衰减曲线和 RT60
+## Decay curves and RT60
 
-1. 按 `1`–`4` 选定一个声源。按 `B` 可固定参考姿态，便于复现。按 `D` 查看当前页的对照，按 `A` 可以更新快照。
-2. 图中叠加空房和有家具的后段能量衰减曲线。按 `M` 切换麦克风，界面同时列出当前声源的四路后段 RT60。
-3. 到 [`outputs/`](outputs/) 查看导出的文件。一次捕捉会生成两份 **16 kHz 四通道 WAV** 和一份 CSV。WAV 的通道顺序为 **前、后、左、右**。CSV 按声源和麦克风列出后段与整条 RIR 的 RT60 估计。
+1. Select a single sound source with `1`–`4`. Press `B` to use the fixed reference pose for repeatable results. Press `D` to view the comparison or `A` to capture it again.
+2. The plot overlays the late energy decay curves for the empty and furnished room. Press `M` to change the microphone shown in the plot. The viewer lists the late RT60 estimates for all four microphones for the selected source.
+3. Open [`outputs/`](outputs/) for the exports. Each capture produces two **16 kHz, four-channel WAV files** and one CSV. The WAV channel order is **front, rear, left, right**. The CSV lists late-tail and full-RIR RT60 estimates by source and microphone.
 
-下表是项目自带的参考姿态样例，使用沙发后方的 `Source3`。完整数据在 [RT60 对照 CSV](outputs/reverb_comparison_rt60.csv)。
+The table below shows the bundled reference-pose example for `Source3`, the speaker behind the sofa. See the [RT60 comparison CSV](outputs/reverb_comparison_rt60.csv) for the full results.
 
-| 麦克风 | 空房后段 RT60 | 有家具后段 RT60 |
+| Microphone | Empty room late RT60 | Furnished room late RT60 |
 | --- | ---: | ---: |
-| 前 | 0.278 s | 0.248 s |
-| 后 | 0.284 s | 0.253 s |
-| 左 | 0.274 s | 0.241 s |
-| 右 | 0.286 s | 0.251 s |
+| Front | 0.278 s | 0.248 s |
+| Rear | 0.284 s | 0.253 s |
+| Left | 0.274 s | 0.241 s |
+| Right | 0.286 s | 0.251 s |
 
-## 声学模型与适用范围
+## Acoustic model and scope
 
-- **早期响应**由矩形房间的镜像声源模型计算。沙发、木茶几和窗前织物使用简化几何，对直达及一次墙面反射加入透射损失，并计算家具表面的一次反射。吸声参数按频带设置，透射参数为估计值。
-- **后段混响**使用统计扩散模型。空房的衰减基线用 Eyring 公式估算，有家具时按频带加入等效吸声面积。后段能量曲线用 Schroeder 反向积分计算，RT60 从 −5 至 −25 dB 的拟合区间外推。
-- **验证范围**是颈部运动、麦克风位置和声学对照。当前参数未经实测房间校准，家具多次反射、头部遮挡和绕射、整机接触动力学仍待验证或建模。
+- **Early response.** The rectangular room uses an image-source model. Simplified geometry for the sofa, wooden coffee table, and window fabric adds transmission loss to direct paths and first room-surface reflections. The model also computes first reflections from furniture. Absorption varies by frequency band, and the transmission parameters are estimates.
+- **Late reverberation.** The model uses a statistical diffuse tail. The Eyring equation gives the empty-room baseline, and the furnished mode adds equivalent absorption area by frequency band. The decay curve uses Schroeder backward integration. The RT60 estimate extrapolates from a fit over the −5 to −25 dB interval.
+- **Scope of validation.** Verification covers neck motion, microphone positions, and acoustic comparisons. The parameters have yet to be calibrated against room measurements. Multiple furniture reflections, head occlusion and diffraction, and full-body contact dynamics remain outside the validated scope.
 
-## 项目文件
+## Project files
 
-| 路径 | 内容 |
+| Path | Contents |
 | --- | --- |
-| [`view_reachy_mujoco.py`](view_reachy_mujoco.py) | MuJoCo 界面、按键、波形及衰减视图。 |
-| [`reachy_acoustic.py`](reachy_acoustic.py)、[`live_acoustics.py`](live_acoustics.py) | 房间响应、四路音频渲染与实时播放。 |
-| [`furniture_acoustics.py`](furniture_acoustics.py)、[`late_reverb.py`](late_reverb.py) | 家具遮挡、反射与吸声，以及后段混响和 RT60 分析。 |
-| [`reachy_mujoco.py`](reachy_mujoco.py)、[`robot_source/`](robot_source/) | Reachy 2 模型构建脚本、URDF 和网格。 |
-| [`assets/`](assets/) | 公寓原始 GLB、转换网格与贴图。 |
-| [`outputs/reachy2_furniture_comparison.mjz`](outputs/reachy2_furniture_comparison.mjz)、[`outputs/playback/`](outputs/playback/) | 界面默认加载的模型和五个页面预置的对照录音。 |
-| `human_1.wav`–`human_4.wav`、`runtime/` | 四个输入声源和便携 Python 运行环境。 |
+| [`view_reachy_mujoco.py`](view_reachy_mujoco.py) | MuJoCo viewer, keyboard controls, waveforms, and decay plots. |
+| [`reachy_acoustic.py`](reachy_acoustic.py), [`live_acoustics.py`](live_acoustics.py) | Room response, four-channel audio rendering, and live playback. |
+| [`furniture_acoustics.py`](furniture_acoustics.py), [`late_reverb.py`](late_reverb.py) | Furniture occlusion, reflection, and absorption, plus late reverberation and RT60 analysis. |
+| [`reachy_mujoco.py`](reachy_mujoco.py), [`robot_source/`](robot_source/) | Reachy 2 model builder, URDF, and meshes. |
+| [`assets/`](assets/) | Original apartment GLB, converted meshes, and textures. |
+| [`outputs/reachy2_furniture_comparison.mjz`](outputs/reachy2_furniture_comparison.mjz), [`outputs/playback/`](outputs/playback/) | Default MuJoCo scene and the bundled A/B recordings for all five pages. |
+| `human_1.wav`–`human_4.wav`, `runtime/` | Four input recordings and the portable Python runtime. |
 
-房间资产来自 tevy 的 [Furnished Apartment Room](https://tevy.dev/models/apartment-room)，采用 CC0 1.0，转换说明见 [房间资产来源](assets/ROOM_SOURCE.md)。Reachy 2 的上游许可见 [`licenses/`](licenses/) 和 [`robot_source/LICENSE`](robot_source/LICENSE)。公开分享原始语音或模拟录音前，请确认对应音频的发布权限。
+The apartment asset is tevy's [Furnished Apartment Room](https://tevy.dev/models/apartment-room), released under CC0 1.0. See the [asset attribution and conversion notes](assets/ROOM_SOURCE.md). The upstream Reachy 2 licenses are in [`licenses/`](licenses/) and [`robot_source/LICENSE`](robot_source/LICENSE). Confirm the audio distribution rights before publicly sharing the speech recordings or their simulated versions.
