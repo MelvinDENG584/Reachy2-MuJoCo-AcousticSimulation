@@ -1,0 +1,89 @@
+{
+  "method": "Independent joints at0; recursively apply source multiplier and offset. Working URDF removes mimic tags to avoid yourdfpy nested-mimic fallback; all joint transforms unchanged.",
+  "relations": [
+    {
+      "name": "left_bar_joint_mimic",
+      "joint": "tripod_joint",
+      "multiplier": "0.2864183599287582",
+      "offset": "-0.1967146343049915",
+      "resolved_position": -0.1967146343049915
+    },
+    {
+      "name": "left_bar_prism_joint_mimic",
+      "joint": "tripod_joint",
+      "multiplier": "-0.9861535348976198",
+      "offset": "0.4814718126556904",
+      "resolved_position": 0.4814718126556904
+    },
+    {
+      "name": "right_bar_joint_mimic",
+      "joint": "tripod_joint",
+      "multiplier": "0.2864183599287582",
+      "offset": "-0.1967146343049915",
+      "resolved_position": -0.1967146343049915
+    },
+    {
+      "name": "right_bar_prism_joint_mimic",
+      "joint": "tripod_joint",
+      "multiplier": "-0.9861535348976198",
+      "offset": "0.4814718126556904",
+      "resolved_position": 0.4814718126556904
+    },
+    {
+      "name": "r_hand_finger_proximal",
+      "joint": "r_hand_finger",
+      "multiplier": "-0.4689",
+      "offset": "0.554",
+      "resolved_position": 0.554
+    },
+    {
+      "name": "r_hand_finger_proximal_mimic",
+      "joint": "r_hand_finger_proximal",
+      "multiplier": "1",
+      "offset": "0",
+      "resolved_position": 0.554
+    },
+    {
+      "name": "r_hand_finger_distal",
+      "joint": "r_hand_finger",
+      "multiplier": "0.4689",
+      "offset": "-0.554",
+      "resolved_position": -0.554
+    },
+    {
+      "name": "r_hand_finger_distal_mimic",
+      "joint": "r_hand_finger",
+      "multiplier": "0.4689",
+      "offset": "-0.554",
+      "resolved_position": -0.554
+    },
+    {
+      "name": "l_hand_finger_proximal",
+      "joint": "l_hand_finger",
+      "multiplier": "-0.4689",
+      "offset": "0.554",
+      "resolved_position": 0.554
+    },
+    {
+      "name": "l_hand_finger_proximal_mimic",
+      "joint": "l_hand_finger_proximal",
+      "multiplier": "1",
+      "offset": "0",
+      "resolved_position": 0.554
+    },
+    {
+      "name": "l_hand_finger_distal",
+      "joint": "l_hand_finger",
+      "multiplier": "0.4689",
+      "offset": "-0.554",
+      "resolved_position": -0.554
+    },
+    {
+      "name": "l_hand_finger_distal_mimic",
+      "joint": "l_hand_finger",
+      "multiplier": "0.4689",
+      "offset": "-0.554",
+      "resolved_position": -0.554
+    }
+  ]
+}

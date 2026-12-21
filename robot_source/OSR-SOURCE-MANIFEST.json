@@ -1,0 +1,427 @@
+{
+  "repository": "pollen-robotics/reachy2_qpik",
+  "revision": "149948db13b108b9f4a940a5bb94f50422eadd27",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "6e82c1c7acf04e67544228844083a21a5bffb8d4a76b9d5066d3cf2c9a917e4b",
+      "bytes": 11345
+    },
+    {
+      "path": "README.md",
+      "sha256": "78b1980b16283cbbad98a0ba4a83fc120e079734151ba1466e21a998728d8fb5",
+      "bytes": 5576
+    },
+    {
+      "path": "src/config_files/Log/OrbbecSDK.log.txt",
+      "sha256": "74454ddf897c819fdbc26a2904581fb5a5c085473b4c8997af5a637ed1e49d92",
+      "bytes": 75659
+    },
+    {
+      "path": "src/config_files/__init__.py",
+      "sha256": "e46398c451ff8408de42fff07301f34825fd59240d03ad9b05ea3f39938aa647",
+      "bytes": 98
+    },
+    {
+      "path": "src/config_files/dynamixel_description/CMakeLists.txt",
+      "sha256": "385b4c029a0805a16f907e784c9a6ea1677792353d3bdd4c52ee9372c4b4e52c",
+      "bytes": 956
+    },
+    {
+      "path": "src/config_files/dynamixel_description/config/antennas.yaml",
+      "sha256": "82dae2b7d6f9fbd6608bb168ca9d9de5fba6fbf6d919528f431ca50d961dd542",
+      "bytes": 297
+    },
+    {
+      "path": "src/config_files/dynamixel_description/config/grippers.yaml",
+      "sha256": "df38da0be788d3928ed97e19d83cc11bf5863786d40807444f6912e4bad348a3",
+      "bytes": 291
+    },
+    {
+      "path": "src/config_files/dynamixel_description/config/two_fake.yaml",
+      "sha256": "207f229ebced983e81b44fd008443221b7d2e15ef7ed32e6ac7da022204e2ad4",
+      "bytes": 74
+    },
+    {
+      "path": "src/config_files/dynamixel_description/config/two_xl330.yaml",
+      "sha256": "7713947a4609da36841816c4c9bde81f28f722cd150afcdf6695c9a3448487af",
+      "bytes": 295
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_base_collider.dae",
+      "sha256": "b401f412d5da03eb23567840529cf855cc65497d2fd1eeb16214125e27a5d9d1",
+      "bytes": 21346
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_base_visual.dae",
+      "sha256": "38daf7d1c310ce8ed3f26983ef345f9cec4a11ea3c891d585a4a8a3281e5bd3d",
+      "bytes": 93422
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_distal.dae",
+      "sha256": "04241c42aee1f64574b85eee8a501a031a2aebc2b7d71625ea2565acc31ea013",
+      "bytes": 282313
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_distal_collider.dae",
+      "sha256": "3c05adbfb9c82d30574517a5a31520f0af5154597fdf9a6c49b621973f626f88",
+      "bytes": 19358
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_distal_visual.dae",
+      "sha256": "4fbe155a6a5c7c861be81207cc48f5235471285707a1469e3aaaee0afe3c3413",
+      "bytes": 167432
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_left_collider.dae",
+      "sha256": "bff911fd8235bdd0f52bd4aff30b4e53e4c1ac02bc1ad3ef9d4ceaa854b59739",
+      "bytes": 12523
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_left_visual.dae",
+      "sha256": "6342bb5dc92e31367fa5b9a1b575d4fd945aafdfc43436f401abf75e59220b38",
+      "bytes": 861600
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_proximal_collider.dae",
+      "sha256": "26f93a69116ace0d066541f49592f99fd5e715936037faed6b0bfdfff889ab36",
+      "bytes": 34709
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_proximal_visual.dae",
+      "sha256": "31fee84c8a7531572fbbf2328f52667cea017f83e022709f0c3c32f8b78e8b44",
+      "bytes": 263406
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_right_collider.dae",
+      "sha256": "b154dfd7e422368d1ef8615585f4f8e14fd1d749982f3ba1a57064bc0c2bd16f",
+      "bytes": 14927
+    },
+    {
+      "path": "src/config_files/dynamixel_description/meshes/pincette_right_visual.dae",
+      "sha256": "b9b1619fcc147734b209ae7890ccb5b95c2b44b22ccfee380ca6e9568aa2f61b",
+      "bytes": 1150398
+    },
+    {
+      "path": "src/config_files/dynamixel_description/package.xml",
+      "sha256": "4eddd249306b87773d1b4dcdb24a85fdac91ff0730354670e5b877a9c9396c7c",
+      "bytes": 610
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel.ros2_control.xacro",
+      "sha256": "35e489e0dfb1accdb0c43437367289eb6a953d3d8fce2e997ed2f4b3a02d3ef4",
+      "bytes": 2049
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel_actuator_control.ros2_control.xacro",
+      "sha256": "82a22784ff5536dd2c610e92bb89f61a4ecf756c79780c94ccc519295ea178df",
+      "bytes": 359
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel_axis_control.ros2_control.xacro",
+      "sha256": "4fd53b36950498b540dd291e776ee026a1d1b32e081821b37a4ff8f0db5df93d",
+      "bytes": 585
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel_gripper.ros2_control.xacro",
+      "sha256": "00798fa44b93ad593f74efc670eaaae49c0d75857342bd4505174f132a746ec2",
+      "bytes": 8505
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel_gripper_axis_control.ros2_control.xacro",
+      "sha256": "8215b3521c09653eb9a2a25f1cbd9897d99b491c0dc9720ff7fdcf03246e853e",
+      "bytes": 4615
+    },
+    {
+      "path": "src/config_files/dynamixel_description/ros2_control/dynamixel_raw_motor_control.ros2_control.xacro",
+      "sha256": "bdf2235b2f6fb7f5262af27b691ed8b9ec757f1e04d8d2648666e9a24d1c192d",
+      "bytes": 868
+    },
+    {
+      "path": "src/config_files/dynamixel_description/urdf/dynamixel_gripper.urdf.xacro",
+      "sha256": "c532c2bf023ab31ee8686d6943ca65e7d7605d1abe335cf066f030c025e09481",
+      "bytes": 11095
+    },
+    {
+      "path": "src/config_files/orbita2d_description/CMakeLists.txt",
+      "sha256": "c89f18c49c9465653568e8b9c3c00b91b782ef2542fc9dfc05761ca801610bc5",
+      "bytes": 962
+    },
+    {
+      "path": "src/config_files/orbita2d_description/README.md",
+      "sha256": "742f3474ce81a92097e60770ac04c10c0bc2563f7579cd013c39a910c269975e",
+      "bytes": 1149
+    },
+    {
+      "path": "src/config_files/orbita2d_description/config/fake_l_elbow.yaml",
+      "sha256": "446f5ef168f279e8b61522e49fd2385ec73077bed49d9afc7b75bff33bdb3e84",
+      "bytes": 230
+    },
+    {
+      "path": "src/config_files/orbita2d_description/config/fake_l_shoulder.yaml",
+      "sha256": "2af123df21bc8ae47952f142da11553acafa401a204372ae1908286c8820c62b",
+      "bytes": 230
+    },
+    {
+      "path": "src/config_files/orbita2d_description/config/fake_r_elbow.yaml",
+      "sha256": "0f2c689f635d16c2bb06e2cc006155f12922fe4f9837a37fa1512fb0b1ee3b99",
+      "bytes": 231
+    },
+    {
+      "path": "src/config_files/orbita2d_description/config/fake_r_shoulder.yaml",
+      "sha256": "8de556b1ffd9ce07811a9ccb5b32312cb50e9910b983a1ff07bd903619f1e086",
+      "bytes": 231
+    },
+    {
+      "path": "src/config_files/orbita2d_description/config/test.rviz",
+      "sha256": "f8943500656b5e9f4525690e6bce14b8eca45ac96217fe7467d62b949755db5d",
+      "bytes": 6860
+    },
+    {
+      "path": "src/config_files/orbita2d_description/launch/display.launch.py",
+      "sha256": "56ff3043e7132d92555644feea2fb184ae500debd11583f7e30be85ef04d3ba7",
+      "bytes": 2349
+    },
+    {
+      "path": "src/config_files/orbita2d_description/launch/test.launch.py",
+      "sha256": "f437f64b6e30696abb95101432f91d24bd6f4ad17088bb2287c4aea8d6f930e5",
+      "bytes": 6541
+    },
+    {
+      "path": "src/config_files/orbita2d_description/meshes/2D_sphere_visual.dae",
+      "sha256": "4373f0a7bb4ce90fcd9d9c537219fc7b44a4e26a46fb423c3f8f2a50f66aef5d",
+      "bytes": 300808
+    },
+    {
+      "path": "src/config_files/orbita2d_description/package.xml",
+      "sha256": "6c87c107410b91099886e8e2449256fe09e83d7d197f8e2229aaa472aed2128a",
+      "bytes": 696
+    },
+    {
+      "path": "src/config_files/orbita2d_description/ros2_control/orbita2d.ros2_control.xacro",
+      "sha256": "990c0564e2150f41bcd28aac24aa98a6140c47bfafc94a9f29dee2cf4051f12c",
+      "bytes": 1834
+    },
+    {
+      "path": "src/config_files/orbita2d_description/ros2_control/orbita2d_actuator_control.ros2_control.xacro",
+      "sha256": "706a1e9d81a31eab8f5f918fb3128c415893a97adaa6217d6decd43ac2ed7683",
+      "bytes": 397
+    },
+    {
+      "path": "src/config_files/orbita2d_description/ros2_control/orbita2d_axis_control.ros2_control.xacro",
+      "sha256": "463363242e40aa5e6b2857a41f29541913859d3aac31a933d261fca6621f96e0",
+      "bytes": 582
+    },
+    {
+      "path": "src/config_files/orbita2d_description/ros2_control/orbita2d_raw_motor_control.ros2_control.xacro",
+      "sha256": "96df1776e61870013329956be352c7e2bebae69225f593c7521bcf95e65a1140",
+      "bytes": 859
+    },
+    {
+      "path": "src/config_files/orbita2d_description/urdf/orbita2d.urdf.xacro",
+      "sha256": "ea367633db3de1de96f266ec6cc53f241c0588223a633201b64b63206a92f3c4",
+      "bytes": 7366
+    },
+    {
+      "path": "src/config_files/orbita2d_description/urdf/test_orbita2d.urdf.xacro",
+      "sha256": "d63613a02efade55a0397036b00db00a8f2a0298e291b3bd12d59a848a4f3718",
+      "bytes": 3246
+    },
+    {
+      "path": "src/config_files/orbita3d_description/CMakeLists.txt",
+      "sha256": "ef333774f827eb5a0c644c78585566fdfb531674c4c3db2b40fed3a5d14e8250",
+      "bytes": 955
+    },
+    {
+      "path": "src/config_files/orbita3d_description/README.md",
+      "sha256": "dd8c7cb63c38bf54a2a18b4cbdfbcbbcea70594c6bf671cf3a6df553cccf64d3",
+      "bytes": 1183
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/fake.yaml",
+      "sha256": "e6320f9cd8e0f898ec147980eda77169e62f898c96fd53a8c2b9680b2a95f472",
+      "bytes": 494
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/fake_neck.yaml",
+      "sha256": "22c9466d42b2167a91b89af9d85390d96870a0e0127b25181b894fb541701872",
+      "bytes": 536
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/left_wrist_2.yaml",
+      "sha256": "65d5931981373fdf709a56be190a409aa8e46622fb6375282d0de55b555ac6bb",
+      "bytes": 362
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/neck_2.yaml",
+      "sha256": "7dad9ba2d5ec0cb87865198c8fdba9517c0e2d019c387614e3449c2aaee1e658",
+      "bytes": 356
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/right_wrist_2.yaml",
+      "sha256": "217f20cf5d68f167e5616e4064af943a3a98d542d4b49021cb132aadc325649d",
+      "bytes": 363
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/test.rviz",
+      "sha256": "dfa2c708931350e59d26208601a37df22ae72a02ed9c1d75d3eb9790ec08f82c",
+      "bytes": 6297
+    },
+    {
+      "path": "src/config_files/orbita3d_description/config/test_controllers.yaml",
+      "sha256": "8e58ba8372ae194ec9f927c436a0f077fd6fd94ea0d5527b46945d393822a1c6",
+      "bytes": 1544
+    },
+    {
+      "path": "src/config_files/orbita3d_description/launch/display.launch.py",
+      "sha256": "40863f2013bae019aaf1a03321a0ee5407fa1a0ecf44e250173d9fe232cd04c5",
+      "bytes": 2352
+    },
+    {
+      "path": "src/config_files/orbita3d_description/launch/test.launch.py",
+      "sha256": "0722837b686ad83e2e63cc963992ea6a093d44a57c484c17b3338ceb29dbd1c2",
+      "bytes": 6622
+    },
+    {
+      "path": "src/config_files/orbita3d_description/package.xml",
+      "sha256": "dbb99b4afabc510368e01c2dbffcf8b49a196aa3b76e0de9107eef1fe433b175",
+      "bytes": 696
+    },
+    {
+      "path": "src/config_files/orbita3d_description/ros2_control/orbita3d.ros2_control.xacro",
+      "sha256": "52261f0fae0650a38e9c214a91292cfe047ce2fbf677c41a27db61324722106a",
+      "bytes": 1934
+    },
+    {
+      "path": "src/config_files/orbita3d_description/ros2_control/orbita3d_actuator_control.ros2_control.xacro",
+      "sha256": "698060a08e40ca9f64b018288382b5cfe0d99a1c2cad7931093abb0cdcc82333",
+      "bytes": 397
+    },
+    {
+      "path": "src/config_files/orbita3d_description/ros2_control/orbita3d_axis_control.ros2_control.xacro",
+      "sha256": "0c2687ec61948a1c2793d75e1628a89063437dc75cd68812ef6779ff235673ed",
+      "bytes": 580
+    },
+    {
+      "path": "src/config_files/orbita3d_description/ros2_control/orbita3d_raw_motor_control.ros2_control.xacro",
+      "sha256": "ed5d0ac822e963bde8273bc90b84a807e3f641ba08c604f6679d502a78aeaa80",
+      "bytes": 858
+    },
+    {
+      "path": "src/config_files/orbita3d_description/urdf/orbita3d.urdf.xacro",
+      "sha256": "e6e3b3541dae20f8e4afa9f191bf2089977ec7dbbe292a48cd1d9ba3a436821b",
+      "bytes": 6197
+    },
+    {
+      "path": "src/config_files/orbita3d_description/urdf/test_orbita3d.urdf.xacro",
+      "sha256": "68b1bd546ddc134699a555f0e30815e2064cae8af032c9a1e672fd92016ff9f5",
+      "bytes": 3795
+    },
+    {
+      "path": "src/config_files/reachy.urdf",
+      "sha256": "617e5ec8be295f1704c7b6f81201a237f1844afb024833878e5896b2b14afbea",
+      "bytes": 142603
+    },
+    {
+      "path": "src/config_files/reachy_description/CMakeLists.txt",
+      "sha256": "d0cb538ba154e209fbc684b9449949ee90cd294464c3a05368c6aef70abbc0fc",
+      "bytes": 960
+    },
+    {
+      "path": "src/config_files/reachy_description/config/reachy.rviz",
+      "sha256": "d636fdff5d8f0de8a83b70be8f5f00053bc5d7425abe8a6813f58af00604e91b",
+      "bytes": 8639
+    },
+    {
+      "path": "src/config_files/reachy_description/launch/display.launch.py",
+      "sha256": "432b81243dad8074a20b782dc6091f4e1b12ad0fdb7c08ab7f9a47a592e2e8a6",
+      "bytes": 2505
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/forearm_collider.dae",
+      "sha256": "f67a41d2e176b8389da09e4ea48db257dad178202130f8e7300b889241740980",
+      "bytes": 146611
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/forearm_visual.dae",
+      "sha256": "0d4ef9a3884a40527d52e7ecf05778c79ee93f971abbf313db453cc0ef80ecd6",
+      "bytes": 2375642
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/head_antenna_visual.dae",
+      "sha256": "e0ef6abd90942e6a38690304fbf3a175bbc94473b1ecbe33936ef93e3308e24b",
+      "bytes": 1459356
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/head_collider.dae",
+      "sha256": "dffaaad236b7d08b1e2928342dd3c7af781350506bdc7aac68940f41253cb2a2",
+      "bytes": 24779
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/head_visual.dae",
+      "sha256": "482a3174af0a6612568e039f5cb560cf278851cd73bba85ad8b5fb2e7b333f1c",
+      "bytes": 199463
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/mobile_base_visual.dae",
+      "sha256": "de0721ec86e7afb044619708c67627b66849c8834d6860ff8ddb7e58f85873ca",
+      "bytes": 986672
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/torso_collider.dae",
+      "sha256": "597fdf91878589847c20701513b5c2c4a3fed345a05266cb49b95a9d2a6d64e0",
+      "bytes": 62113
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/torso_visual.dae",
+      "sha256": "eca826d29892daf698351b776d7b4889905d7dd12036dce81077ce8cff14f28d",
+      "bytes": 1642866
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/upper_arm_collider.dae",
+      "sha256": "c8f0b665870b60b307cbf2d8b9b53b49b76c2ff32141345bd8065426977c9d68",
+      "bytes": 66360
+    },
+    {
+      "path": "src/config_files/reachy_description/meshes/upper_arm_visual.dae",
+      "sha256": "cb4332a44457e159bcee3f7cc73da7ae359ff434674242683fec0ce24505c406",
+      "bytes": 2548406
+    },
+    {
+      "path": "src/config_files/reachy_description/package.xml",
+      "sha256": "1858be38439ab22c03a378420b62fa239ca558129f4967083a861c90d55b80ff",
+      "bytes": 664
+    },
+    {
+      "path": "src/config_files/reachy_description/ros2_control/dynamixel_gripper.ros2_control.xacro",
+      "sha256": "571313889bfea6ed0a720918bc31610a6d0d5b454bf40ee560187272d9c2914d",
+      "bytes": 1397
+    },
+    {
+      "path": "src/config_files/reachy_description/urdf/arm.urdf.xacro",
+      "sha256": "a353a8095ac3141f9f9c58e3217c2a1b69671c230962159eec3e2bbdb379d3b2",
+      "bytes": 12527
+    },
+    {
+      "path": "src/config_files/reachy_description/urdf/gz_mimic.urdf.xacro",
+      "sha256": "f02969d16d6b85ee414ff9d739ac479494784f16033e27cf95c084f95440d711",
+      "bytes": 1478
+    },
+    {
+      "path": "src/config_files/reachy_description/urdf/head.urdf.xacro",
+      "sha256": "36c92d2b85756c1df5a830569209ce9dcb9dae73004bb6b8600baabdcdd9fa33",
+      "bytes": 17645
+    },
+    {
+      "path": "src/config_files/reachy_description/urdf/reachy.urdf.xacro",
+      "sha256": "7e5627495bbc2d3e3482575122c159a789a01ad129df879e27085c5c5d5196e0",
+      "bytes": 34140
+    },
+    {
+      "path": "src/config_files/reachy_description/urdf/specs.md",
+      "sha256": "9ffd937f687522f980cc9ffd1aaf70e7490810aa51b28e027271bb2d5e420af7",
+      "bytes": 324
+    }
+  ],
+  "conversion": "yourdfpy 0.0.60 / trimesh 5.1.1; URDF independent joints at zero; passive joints follow source mimic relations where reviewed; visual origins, mesh scale and joint transforms applied; metres converted to millimetres. Original source bytes unchanged. Preview derived October 3, 2026 by Open Source Robotics."
+}
